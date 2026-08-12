@@ -1,0 +1,97 @@
+/* 1. Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Remaining reset... */
+
+
+/* 2. Global styles */
+body {
+  color: #1f2937;
+  background: white;
+}
+
+/* 3. Reusable classes */
+.container {
+  width: calc(100% - 2rem);
+  max-width: 62.5rem;
+  margin-inline: auto;
+}
+
+.button {
+  padding: 0.5rem 1.75rem;
+  color: white;
+  background: #3882f6;
+  border: 0;
+  border-radius: 0.5rem;
+}
+
+
+/* 4. Header */
+.site-header {
+  padding: 1rem 0;
+  color: white;
+  background: #1f2937;
+}
+
+.header-content{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.site-header nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.site-header a{
+  color: white;
+}
+
+
+/* 5. Hero */
+.hero {
+  padding: 6rem 0;
+  color: white;
+  background: #1f2937;
+}
+
+
+/* 6. Information */
+.information {
+  padding: 5rem 0;
+}
+
+
+/* 7. Testimonial */
+.testimonial {
+  padding: 6rem 0;
+  background: #e5e7eb;
+}
+
+
+/* 8. Call to action */
+.signup-section {
+  padding: 5rem 0;
+}
+
+
+/* 9. Footer */
+footer {
+  padding: 2rem;
+  color: white;
+  text-align: center;
+  background: #1f2937;
+}
+
+
+/* 10. Responsive rules */
+@media (max-width: 48rem) {
+  .hero-content {
+    grid-template-columns: 1fr;
+  }
+}
